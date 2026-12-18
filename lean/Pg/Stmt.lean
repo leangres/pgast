@@ -1008,7 +1008,7 @@ deriving DecidableEq, Repr
 
     `INSERT` / `UPDATE` / `DELETE` existed only INSIDE PL/pgSQL function bodies,
     as `BodyStmt` arms. That left the top-level forms inexpressible — and per
-    savvifi/graph's migration ownership notes, the seed and backfill half of the
+    gnomon-sh/graph's migration ownership notes, the seed and backfill half of the
     migration corpus is exactly top-level `INSERT INTO graph.*`.
 
     These are plain structures over the existing `Expr` / `SelectQuery` abbrevs,

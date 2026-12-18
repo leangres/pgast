@@ -3,7 +3,7 @@
 ## 17.6.2 — top-level INSERT / UPDATE / DELETE
 
 `INSERT`/`UPDATE`/`DELETE` existed only as PL/pgSQL `BodyStmt` arms. The
-Aion-owned half of the migration corpus is exactly the top-level
+Gnomon-owned half of the migration corpus is exactly the top-level
 `INSERT INTO graph.*` files, so none of it could be expressed.
 
 Adds `InsertSource` (`values` / `query` / `defaultValues`), `InsertStmt`,

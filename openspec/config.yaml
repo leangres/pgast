@@ -1,0 +1,24 @@
+schema: spec-driven
+skillsScope: project
+context: |
+  pgast is the writing side: a small, closed Postgres AST and the printer that turns it into SQL.
+  It is deliberately incomplete. Every constructor needs a printer arm and a pinned rendering.
+  Never add a raw String statement or a DO block; either would make theorems over the AST vacuous.
+  Versioned as <pg_major>.<pg_minor>.<patch>.
+  Lean core only: no mathlib, no batteries. The toolchain is pinned in tools/lake/lean-toolchain.
+  Keep proven, checked on concrete data, pinned output, assumed, and planned claims distinct.
+  A new theorem or gate needs a deliberate-break check: break what it constrains and watch it fail.
+  Published registry versions are immutable; a correction ships as a new version.
+  This repository is public. Do not name private consumers, their schemas, or unfixed findings in live systems.
+rules:
+  proposal:
+    - Name the observable gap, and cite the file, test, or issue that shows it.
+    - List every leangres module the change touches and the order they release in.
+  specs:
+    - State behavior that a build target can check, and name what is not covered.
+    - Never describe planned behavior in openspec/specs; it belongs in a change.
+  design:
+    - Say which existing pins, theorems, or equivalence claims must stay green unchanged.
+  tasks:
+    - End each task with the target or command that proves it.
+    - Mark a task done only after that target passed.

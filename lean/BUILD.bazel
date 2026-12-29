@@ -1,7 +1,7 @@
 load("@rules_lean//lean:lean.bzl", "lean_library", "lean_olean_archive", "lean_test")
 
 # `Pg.Ast` / `Pg.Stmt` — the Postgres dialect layer over the generic SQL AST, plus
-# the pretty-printer whose output is gated against Postgres's own parser.
+# the pretty-printer, whose exact output is pinned by the tests below.
 #
 # The `Ext` seam: `Pg/Ast.lean` does
 # `abbrev Expr := Polyglot.Sql.Ast.Expr ExprExt`, contributing 22 Postgres-specific
